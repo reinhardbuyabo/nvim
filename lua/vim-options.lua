@@ -14,7 +14,7 @@ vim.cmd("set nowrap")
 
 vim.cmd("set noswapfile")
 vim.cmd("set nobackup")
-vim.cmd("set undodir=" .. os.getenv("HOME") .. "/.vim/undodir")
+vim.cmd("set undodir=" .. os.getenv("USERPROFILE") .. "/.vim/undodir")
 vim.cmd("set undofile")
 
 vim.cmd("set nohlsearch")
